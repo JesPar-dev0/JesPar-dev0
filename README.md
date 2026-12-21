@@ -45,7 +45,7 @@ Estoy en 7.º ciclo de Ingeniería Informática en la PUCP. Uso SQL, R y Excel p
 
 ### `> actividad`
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=JesPar-dev0&theme=github-compact&color=39FF14&line=39FF14&point=39FF14&hide_border=true" alt="Gráfico de actividad" width="100%"/>
+<img src="https://ghchart.rshah.org/39FF14/JesPar-dev0" alt="Contribuciones" width="100%"/>
 
 ### `> contacto`
 
