@@ -1,52 +1,79 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=140&section=header&text=Jes%C3%BAs%20Santiva%C3%B1ez&fontColor=39FF14&fontSize=48&desc=Ingenier%C3%ADa%20Inform%C3%A1tica%20(PUCP)%20%C2%B7%20an%C3%A1lisis%20de%20datos%20y%20procesos&descAlignY=78&descSize=18&fontAlignY=42" alt="Jesús Santivañez" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,60:0e4429,100:39FF14&height=220&section=header&text=Hola,%20soy%20Jes%C3%BAs&fontColor=ffffff&fontSize=52&fontAlignY=36&desc=Datos%20%C2%B7%20Procesos%20%C2%B7%20Arquitectura&descAlignY=58&descSize=20&animation=fadeIn" width="100%" alt="Hola, soy Jesús"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=39FF14&center=true&vCenter=true&width=600&lines=Analizo+datos+con+SQL%2C+R+y+Excel;Modelo+y+mido+procesos+en+BPMN;Busco+pr%C3%A1cticas+en+datos+o+procesos" alt="Frases"/>
+<a href="https://github.com/JesPar-dev0"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=39FF14&center=true&vCenter=true&width=640&lines=Estudiante+de+Ingenier%C3%ADa+Inform%C3%A1tica+%40+PUCP;Convierto+datos+desordenados+en+respuestas;Dibujo+procesos+para+ver+d%C3%B3nde+se+traban;Buscando+pr%C3%A1cticas+en+datos+o+procesos" alt="Typing SVG"/></a>
+
+<a href="https://www.linkedin.com/in/jesus-santiva%C3%B1ez-068419446/"><img src="https://img.shields.io/badge/LinkedIn-conectemos-39FF14?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn"/></a>
+<img src="https://komarev.com/ghpvc/?username=JesPar-dev0&style=for-the-badge&color=39FF14&label=visitas" alt="Visitas"/>
 
 </div>
 
-### `> about`
+<br/>
 
-Estoy en 7.º ciclo de Ingeniería Informática en la PUCP. Uso SQL, R y Excel para analizar datos y medir procesos, y modelo procesos en BPMN. Trabajo en desarrollo y diseño de producto en Avasol Tech & AI. Busco prácticas en análisis de datos o de procesos.
+## 👋 Sobre mí
 
-### `> stack`
+Estudio Ingeniería Informática en la PUCP y voy en 7.º ciclo. Lo que más disfruto es agarrar un dataset desordenado o un proceso que nadie ha dibujado y dejarlo claro: limpio los datos, los analizo y cuento lo que encontré, o modelo el proceso, lo simulo y veo dónde se pierde el tiempo.
 
-![SQL](https://img.shields.io/badge/SQL-0d1117?style=flat-square&logo=mysql&logoColor=39FF14)
-![MySQL](https://img.shields.io/badge/MySQL-0d1117?style=flat-square&logo=mysql&logoColor=39FF14)
-![R](https://img.shields.io/badge/R-0d1117?style=flat-square&logo=r&logoColor=39FF14)
-![Excel](https://img.shields.io/badge/Excel-0d1117?style=flat-square&logo=microsoftexcel&logoColor=39FF14)
-![Java](https://img.shields.io/badge/Java-0d1117?style=flat-square&logo=openjdk&logoColor=39FF14)
-![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=39FF14)
-![BPMN](https://img.shields.io/badge/BPMN%20%C2%B7%20Bizagi-0d1117?style=flat-square&logo=diagramsdotnet&logoColor=39FF14)
-![UML](https://img.shields.io/badge/UML%20%C2%B7%20draw.io-0d1117?style=flat-square&logo=diagramsdotnet&logoColor=39FF14)
-![Git](https://img.shields.io/badge/Git-0d1117?style=flat-square&logo=git&logoColor=39FF14)
-![Power BI](https://img.shields.io/badge/Power%20BI%20(aprendiendo)-0d1117?style=flat-square&logo=powerbi&logoColor=39FF14)
+- 🧑‍💻 Hoy hago desarrollo y diseño de producto en **Avasol Tech & AI**
+- 📈 Estoy aprendiendo **Power BI** y pasando mi análisis de adopción de R a **Python**
+- 🎯 Busco **prácticas** en análisis de datos o de procesos
+- 💬 Escríbeme si quieres hablar de SQL, BPMN o arquitectura de software
 
-### `> proyectos`
+## 🚀 Proyectos
 
-<p>
-<a href="https://github.com/JesPar-dev0/analisis-adopcion-mascotas-r"><img src="https://github-readme-stats.vercel.app/api/pin/?username=JesPar-dev0&repo=analisis-adopcion-mascotas-r&theme=github_dark&title_color=39FF14&icon_color=39FF14&hide_border=true" alt="analisis-adopcion-mascotas-r" width="49%"/></a>
-<a href="https://github.com/JesPar-dev0/procesos-bpmn-portafolio"><img src="https://github-readme-stats.vercel.app/api/pin/?username=JesPar-dev0&repo=procesos-bpmn-portafolio&theme=github_dark&title_color=39FF14&icon_color=39FF14&hide_border=true" alt="procesos-bpmn-portafolio" width="49%"/></a>
-<a href="https://github.com/JesPar-dev0/radar-pucp-arquitectura"><img src="https://github-readme-stats.vercel.app/api/pin/?username=JesPar-dev0&repo=radar-pucp-arquitectura&theme=github_dark&title_color=39FF14&icon_color=39FF14&hide_border=true" alt="radar-pucp-arquitectura" width="49%"/></a>
-<a href="https://github.com/JesPar-dev0/sistema-venta-libros"><img src="https://github-readme-stats.vercel.app/api/pin/?username=JesPar-dev0&repo=sistema-venta-libros&theme=github_dark&title_color=39FF14&icon_color=39FF14&hide_border=true" alt="sistema-venta-libros" width="49%"/></a>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🐾 <a href="https://github.com/JesPar-dev0/analisis-adopcion-mascotas-r">Adopción de mascotas</a></h3>
+      <p>¿Qué hace que un perro o un gato salga adoptado? Lo analizamos con unos 120 000 registros del Austin Animal Center. Yo me encargué de limpiar los datos, el análisis descriptivo y el ANOVA.</p>
+      <img src="https://img.shields.io/badge/R-0d1117?style=flat-square&logo=r&logoColor=39FF14"/> <img src="https://img.shields.io/badge/ANOVA-0d1117?style=flat-square"/> <img src="https://img.shields.io/badge/ggplot2-0d1117?style=flat-square"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🗺️ <a href="https://github.com/JesPar-dev0/radar-pucp-arquitectura">Radar PUCP</a></h3>
+      <p>Arquitectura de una plataforma que muestra en el mapa del campus qué aulas están libres en tiempo real, con conteo de personas por visión artificial. Fui el arquitecto de software del equipo.</p>
+      <img src="https://img.shields.io/badge/UML-0d1117?style=flat-square&logo=diagramsdotnet&logoColor=39FF14"/> <img src="https://img.shields.io/badge/Spring%20Boot-0d1117?style=flat-square&logo=springboot&logoColor=39FF14"/> <img src="https://img.shields.io/badge/YOLO-0d1117?style=flat-square"/> <img src="https://img.shields.io/badge/RabbitMQ-0d1117?style=flat-square&logo=rabbitmq&logoColor=39FF14"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔄 <a href="https://github.com/JesPar-dev0/procesos-bpmn-portafolio">Procesos en BPMN</a></h3>
+      <p>Dos casos de negocio modelados de punta a punta: proceso actual, propuesta de mejora, simulación en Bizagi para comparar escenarios y una automatización en Kissflow.</p>
+      <img src="https://img.shields.io/badge/BPMN-0d1117?style=flat-square"/> <img src="https://img.shields.io/badge/Bizagi-0d1117?style=flat-square"/> <img src="https://img.shields.io/badge/Kissflow-0d1117?style=flat-square"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📚 <a href="https://github.com/JesPar-dev0/sistema-venta-libros">Tienda de libros</a></h3>
+      <p>Backend de una librería en línea: catálogo, ventas y reportes, con capa DAO en Java y base de datos MySQL.</p>
+      <img src="https://img.shields.io/badge/Java-0d1117?style=flat-square&logo=openjdk&logoColor=39FF14"/> <img src="https://img.shields.io/badge/MySQL-0d1117?style=flat-square&logo=mysql&logoColor=39FF14"/> <img src="https://img.shields.io/badge/JasperReports-0d1117?style=flat-square"/>
+    </td>
+  </tr>
+</table>
+
+## 🛠️ Con qué trabajo
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,r,python,java,spring,git,github,linux,vscode,idea&theme=dark" alt="Stack"/>
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Excel-0d1117?style=for-the-badge&logo=microsoftexcel&logoColor=39FF14"/>
+  <img src="https://img.shields.io/badge/Bizagi%20%C2%B7%20BPMN-0d1117?style=for-the-badge&logo=diagramsdotnet&logoColor=39FF14"/>
+  <img src="https://img.shields.io/badge/draw.io%20%C2%B7%20UML-0d1117?style=for-the-badge&logo=diagramsdotnet&logoColor=39FF14"/>
+  <img src="https://img.shields.io/badge/Power%20BI-aprendiendo-0d1117?style=for-the-badge&logo=powerbi&logoColor=39FF14&labelColor=0d1117&color=0e4429"/>
 </p>
 
-### `> stats`
+## 📊 En números
 
-<p>
-<img src="https://github-readme-stats.vercel.app/api?username=JesPar-dev0&show_icons=true&theme=github_dark&title_color=39FF14&icon_color=39FF14&hide_border=true&include_all_commits=true" alt="GitHub stats" width="49%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JesPar-dev0&layout=compact&theme=github_dark&title_color=39FF14&hide_border=true" alt="Lenguajes" width="49%"/>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=JesPar-dev0&show_icons=true&hide_border=true&bg_color=0d1117&title_color=39FF14&icon_color=39FF14&text_color=c9d1d9&include_all_commits=true&rank_icon=github" height="165" alt="Stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JesPar-dev0&layout=compact&hide_border=true&bg_color=0d1117&title_color=39FF14&text_color=c9d1d9" height="165" alt="Lenguajes"/>
 </p>
 
 <p align="center">
-<img src="https://streak-stats.demolab.com/?user=JesPar-dev0&theme=github-dark-blue&ring=39FF14&fire=39FF14&currStreakLabel=39FF14&hide_border=true" alt="Racha"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JesPar-dev0/JesPar-dev0/output/snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JesPar-dev0/JesPar-dev0/output/snake.svg"/>
+    <img alt="Serpiente comiéndose mis contribuciones" src="https://raw.githubusercontent.com/JesPar-dev0/JesPar-dev0/output/snake-dark.svg"/>
+  </picture>
 </p>
 
-### `> actividad`
-
-<img src="https://ghchart.rshah.org/39FF14/JesPar-dev0" alt="Contribuciones" width="100%"/>
-
-### `> contacto`
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=39FF14)](https://www.linkedin.com/in/jesus-santiva%C3%B1ez-068419446/)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:39FF14,40:0e4429,100:0d1117&height=120&section=footer" width="100%"/>
