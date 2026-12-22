@@ -6,28 +6,16 @@ Trabajo en desarrollo y diseño de producto en Avasol Tech & AI. Busco práctica
 
 ### Proyectos
 
-Toca un proyecto para verlo en movimiento.
-
-<details>
-<summary><b>Adopción de mascotas</b> · limpieza en R, descriptivo y ANOVA</summary>
-<br><img src="assets/b1-adopcion-mascotas.svg" alt="Barras de adopción por especie y edad que crecen; forma ilustrativa sin cifras." width="100%">
-<p><a href="https://github.com/JesPar-dev0/analisis-adopcion-mascotas-r">Ver el repositorio →</a></p>
-</details>
-<details>
-<summary><b>Radar PUCP</b> · arquitectura de una app de aulas libres</summary>
-<br><img src="assets/b2-radar-pucp.svg" alt="Mapa del campus donde las aulas libres se encienden en verde." width="100%">
-<p><a href="https://github.com/JesPar-dev0/radar-pucp-arquitectura">Ver el repositorio →</a></p>
-</details>
-<details>
-<summary><b>Procesos en BPMN</b> · Bizagi y Kissflow</summary>
-<br><img src="assets/b3-procesos-bpmn.svg" alt="Una ficha recorre un diagrama BPMN y cada tarea se enciende al pasar." width="100%">
-<p><a href="https://github.com/JesPar-dev0/procesos-bpmn-portafolio">Ver el repositorio →</a></p>
-</details>
-<details>
-<summary><b>Tienda de libros</b> · backend en Java con MySQL</summary>
-<br><img src="assets/b4-tienda-libros.svg" alt="Pedidos que entran como filas a una tabla, cada uno con su estado." width="100%">
-<p><a href="https://github.com/JesPar-dev0/sistema-venta-libros">Ver el repositorio →</a></p>
-</details>
+<table>
+<tr>
+<td width="50%"><b><a href="https://github.com/JesPar-dev0/analisis-adopcion-mascotas-r">Adopción de mascotas</a></b><br>Limpié en R los datos del Austin Animal Center e hice el descriptivo y el ANOVA.<br><sub>R</sub></td>
+<td width="50%"><b><a href="https://github.com/JesPar-dev0/radar-pucp-arquitectura">Radar PUCP</a></b><br>Fui el arquitecto de software de una app que muestra las aulas libres en el mapa del campus.<br><sub>UML · Java</sub></td>
+</tr>
+<tr>
+<td><b><a href="https://github.com/JesPar-dev0/procesos-bpmn-portafolio">Procesos en BPMN</a></b><br>Modelé una clínica de mascotas y una distribuidora, simulé la mejora en Bizagi y automaticé un flujo en Kissflow.<br><sub>BPMN · Bizagi · Kissflow</sub></td>
+<td><b><a href="https://github.com/JesPar-dev0/sistema-venta-libros">Tienda de libros</a></b><br>Backend de una librería en línea.<br><sub>Java · MySQL</sub></td>
+</tr>
+</table>
 
 ### Herramientas
 
